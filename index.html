@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Mancilla | Resume</title>
+
+    <!-- Google Fonts: Archivo (headings) + EB Garamond (body text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <!-- My stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- // Intro -->
+    <header class="intro">
+        <div class="content-wrap">
+            <!-- Top bar -->
+            <nav class="top-bar">
+                <a href="#" class="brand">Nathan Mancilla</a>
+                <ul class="nav-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-accent">Get in Touch &#8599;</a>
+            </nav>
+
+            <img src="images/nate.jpg" alt="Nathan Mancilla" class="profile-img column-narrow">
+
+            <div class="column-wide">
+                <h1>Nathan <em>Mancilla</em>.</h1>
+                <h2>Computer Information Technology Student &bull; Cybersecurity Focus</h2>
+                <p>I&rsquo;m working toward my B.S. in Computer Information Technology through CSUN&rsquo;s College of Engineering and Computer Science. The program covers networking, system infrastructure, databases, web programming, project management, and security and information assurance, with a lot of hands-on labs and group projects.</p>
+                <a href="#work" class="btn btn-dark">See My Work &#8594;</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- // Work Experience -->
+        <section id="work" class="work">
+            <div class="content-wrap">
+                <h2><span class="section-number">01</span> Work Experience</h2>
+
+                <!-- Job Details: copy this whole block to add more jobs -->
+                <div class="entry">
+                    <div class="column-narrow">
+                        <h3>CAP 2 Associate</h3>
+                        <p class="company">Walmart</p>
+                        <p class="date">April 2026 &ndash; Present</p>
+                    </div>
+
+                    <div class="column-wide">
+                        <p>Part of the team that unloads incoming trucks and gets freight from the backroom to the sales floor so shelves stay stocked for customers.</p>
+
+                        <ul>
+                            <li>Unload trucks and sort freight onto pallets by department so it can be worked quickly.</li>
+                            <li>Stock shelves and fill empty spots on the sales floor, keeping aisles clean and organized.</li>
+                            <li>Use handheld scanners to check inventory, pull overstock from the backroom, and bin extra product.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- end of Job Details block. -->
+
+                <!-- Job Details: copy this whole block to add more jobs -->
+                <div class="entry">
+                    <div class="column-narrow">
+                        <h3>Delivery Station Associate</h3>
+                        <p class="company">Amazon Delivery Station</p>
+                        <p class="date">November 2025 &ndash; February 2026</p>
+                    </div>
+
+                    <div class="column-wide">
+                        <p>Worked in a fast-paced delivery station getting packages sorted and ready for drivers to deliver the same day.</p>
+
+                        <ul>
+                            <li>Unloaded trucks and moved packages onto conveyor lines for sorting.</li>
+                            <li>Scanned and sorted packages to the correct delivery routes using handheld scanners.</li>
+                            <li>Picked and staged route carts so drivers could load up and leave on schedule.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- end of Job Details block. -->
+            </div>
+        </section>
+
+
+        <!-- // Education -->
+        <section id="education" class="education">
+            <div class="content-wrap">
+                <h2><span class="section-number">02</span> Education</h2>
+
+                <!-- School details: copy this whole block to add more schools. -->
+                <div class="entry">
+                    <h3>California State University, Northridge</h3>
+                    <p class="company">B.S. in Computer Information Technology</p>
+                    <p class="date">2022 &ndash; Present</p>
+
+                    <p>My focus is cybersecurity. I&rsquo;m most interested in protecting networks and systems, and I&rsquo;m building toward a career as an information security analyst. Classes like Network &amp; Security in Business and my cloud and networking labs have helped me see how security fits into every part of IT.</p>
+
+                    <ul>
+                        <li>IS 451: Enterprise Systems (SAP S/4HANA, Oracle NetSuite, Microsoft Project)</li>
+                        <li>IS 435: Network &amp; Security in Business</li>
+                        <li>CIT 384 &amp; CIT 480: Web development and group website projects</li>
+                    </ul>
+                </div>
+                <!-- End of school details. -->
+            </div>
+        </section>
+
+        <!-- // Live Data (DevTools assignment, Step 1B: AJAX request for data.json) -->
+        <section id="live-data" class="live-data">
+            <div class="content-wrap">
+                <h2><span class="section-number">03</span> Live Data</h2>
+                <p>Click the button to load a message from <code>data.json</code> without reloading the page.</p>
+                <button id="load-data" class="btn btn-dark">Load data</button>
+                <p id="data-output"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- // Footer & contact info -->
+    <footer id="contact" class="footer">
+        <div class="content-wrap">
+            <h2>Let's Keep in <em>Touch!</em></h2>
+
+            <!-- Social media and contact links. Add or remove any networks. -->
+            <!-- EDIT: put in your real email and links -->
+            <div class="contact-info">
+                <a href="mailto:email@example.com">email@example.com</a>
+                <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="#" target="_blank">Portfolio</a>
+            </div>
+
+            <!-- Big decorative name (like the template) -->
+            <p class="big-name" aria-hidden="true">Mancilla</p>
+
+            <p class="copyright">Copyright 2026 by Nathan Mancilla</p>
+        </div>
+    </footer>
+
+    <!-- My JavaScript (loads data.json when the button is clicked) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
