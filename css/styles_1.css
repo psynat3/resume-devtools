@@ -1,3 +1,16 @@
+/* =====================================
+   STEP 2C: MOBILE FIXES (DevTools assignment)
+   ===================================== */
+
+/* Include padding and borders in each element's width */
+* { box-sizing: border-box; }
+
+/* Images never grow wider than the box they sit in */
+img { max-width: 100%; height: auto; }
+
+/* The main wrapper shrinks on small screens but stops growing at 960px */
+.content-wrap { width: 90%; max-width: 960px; margin: 0 auto; }
+
 /*
     COLOR PALETTE
     -------------------------------------
@@ -74,9 +87,7 @@ a {
 
 /* Content wrapper (reused in every section) */
 .content-wrap {
-    max-width: 950px;
-    margin: 0 auto;
-    padding: 50px;
+    padding: 50px 0;   /* side padding removed: width: 90% at the top now leaves space on the sides */
     overflow: hidden;
 }
 
@@ -359,7 +370,7 @@ footer h2 em {
     }
 
     .content-wrap {
-        padding: 30px 20px;
+        padding: 30px 0;
     }
 
     /* stack the columns on small screens */
